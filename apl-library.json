@@ -1,20 +1,20 @@
 {
-  "name": "micloud_sdk",
-  "package": "micloud-sdk",
-  "version": "1.0.0",
-  "title": "مكتبة micloud_sdk — مكتبة micloud_sdk للغة APL للغة APL",
-  "description": "مكتبة micloud_sdk للغة APL. كلمات عربية للغة APL تلف حزمة micloud_sdk.",
-  "entry": "micloud_sdk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "micloud-sdk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "micloud_sdk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-micloud_sdk"
+ "name": "micloud_sdk",
+ "package": "micloud-sdk",
+ "version": "1.0.0",
+ "title": "مكتبة micloud_sdk للغة APL",
+ "description": "مكتبة micloud_sdk للغة APL. كلمات عربية للغة APL تلف حزمة micloud_sdk.",
+ "entry": "micloud_sdk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "micloud-sdk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "micloud_sdk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-micloud_sdk"
 }
